@@ -1,13 +1,12 @@
 <div align="center">
 
-# Kohaku / Kohaku912
+# Kohaku912
 
-**バックエンド・アプリケーション開発** ｜ （非公開） 3年次（ネットコース）｜ 2027年3月 卒業見込み
+**バックエンド・アプリケーション開発**
 
 Python / Java / Kotlin / C++ を中心に、サーバーサイドからアプリ・ハードウェア制御まで開発しています。
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kohaku912.github.io-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kohaku912.github.io/portfolio/)
-[![Resume](https://img.shields.io/badge/Resume-%E8%81%B7%E5%8B%99%E7%B5%8C%E6%AD%B4%E6%9B%B8-0f766e?style=for-the-badge&logo=readdotcv&logoColor=white)](https://kohaku912.github.io/portfolio/#)
 [![AtCoder](https://img.shields.io/badge/AtCoder-Cyan%201249-1f8ac0?style=for-the-badge&logo=atcoder&logoColor=white)](https://atcoder.jp/users/tatuki912)
 
 </div>
@@ -66,12 +65,7 @@ WebGL で作った自分だけの 3D ミュージアム。`HTML` `JavaScript` `W
 
 ## 実務経験
 
-| 期間 | 会社 | 形態 | 職種 |
-|---|---|---|---|
-| 2026年6月頃（約1か月） | （非公開） | 業務委託 | フルスタックエンジニア |
-| 2025年8月頃（約2週間） | （非公開） | インターン | XRエンジニア |
-
-（非公開）では **PHP / Laravel** で就職・求人サイトの改修をフルスタックに担当しました。（非公開）では **Unity** でごみ処理場の 3D 見学アプリと、音楽系マネージャー機能の実装・バグ修正を担当しました。
+業務委託（約1か月）で求人サイトの改修を **PHP / Laravel** でフルスタックに担当し、インターン（約2週間）で **Unity** による 3D 見学アプリの開発と機能実装・バグ修正を担当しました。担当工程・使用技術・成果の詳細は、必要に応じて個別に開示します。
 
 ## 資格・受賞
 
