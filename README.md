@@ -2,9 +2,10 @@
 
 # Kohaku912
 
-**バックエンド・アプリケーション開発**
+**Backend / Systems / Hardware**
 
-Python / Java / Kotlin / C++ を中心に、サーバーサイドからアプリ・ハードウェア制御まで開発しています。
+サーバーサイド、低レイヤ、ハードウェア制御。設計・実装・テストを自分で書きます。
+Python / Rust / Kotlin / TypeScript / C++ を中心に、gRPC の分散構成から LiDAR のロボットアームまで。
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kohaku912.github.io-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kohaku912.github.io/portfolio/)
 [![AtCoder](https://img.shields.io/badge/AtCoder-Cyan%201249-1f8ac0?style=for-the-badge&logo=atcoder&logoColor=white)](https://atcoder.jp/users/tatuki912)
@@ -40,12 +41,16 @@ Python / Java / Kotlin / C++ を中心に、サーバーサイドからアプリ
 
 ## 主なプロジェクト
 
+### 🛡️ [AEGIS](https://github.com/Kohaku912/AEGIS) — 6プロセスの自律型アシスタント
+LLM に依存しない決定論的ポリシーエンジンで副作用を統制する、6サーバー構成の自律アシスタント。
+Python / Rust / Kotlin / TypeScript を gRPC で接続し、Docker で運用。`gRPC` `Python` `Rust` `Kotlin` `TypeScript`
+
 ### 🚀 [TaskFlow API](https://github.com/Kohaku912/taskflow-api) — タスク管理 REST API
 サーバーサイドの実装力を示すために、設計から CI まで一通り自作した API。
 
 - JWT 認証（bcrypt によるパスワードハッシュ）、検索・フィルタ・ソート、ページネーション
 - **他人のリソースは 404 を返して存在を秘匿**（IDOR 対策）
-- **テスト 30 件 / カバレッジ 97%**、Docker（非 root）＋ GitHub Actions CI
+- Docker（非 root）＋ GitHub Actions CI
 - 技術：`Python` `FastAPI` `SQLAlchemy 2.0` `Pydantic v2` `pytest` `Docker`
 
 ### 🤖 [JARVIS（仮）](https://github.com/Kohaku912/JARVIS) — 音声 AI アシスタント
