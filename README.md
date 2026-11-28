@@ -9,6 +9,8 @@ Python / Rust / Kotlin / TypeScript / C++ を中心に、gRPC の分散構成か
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kohaku912.github.io-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kohaku912.github.io/portfolio/)
 [![AtCoder](https://img.shields.io/badge/AtCoder-Cyan%201249-1f8ac0?style=for-the-badge&logo=atcoder&logoColor=white)](https://atcoder.jp/users/tatuki912)
+[![Zenn](https://img.shields.io/badge/Zenn-kohaku912-3ea8ff?style=for-the-badge&logo=zenn&logoColor=white)](https://zenn.dev/kohaku912)
+[![Side-Effect Budget](https://img.shields.io/badge/Side--Effect%20Budget-open-b9f24a?style=for-the-badge&logo=opensourceinitiative&logoColor=black)](https://kohaku912.github.io/portfolio/tools/side-effect-budget/)
 
 </div>
 
@@ -67,6 +69,11 @@ Python / Rust / Kotlin / TypeScript を gRPC で接続し、Docker で運用。`
 
 ### 🏛️ [MyMuseum](https://github.com/Kohaku912/MyMuseum) — 3D ミュージアム
 WebGL で作った自分だけの 3D ミュージアム。`HTML` `JavaScript` `WebGL`
+
+## 記事・ツール
+
+- 📝 [AIに「消していい？」と聞かれたら — 副作用を予算化する6プロセス設計](https://zenn.dev/kohaku912/articles/e64aafabbd01cc)（Zenn）
+- 🧮 [副作用予算チェックリスト](https://kohaku912.github.io/portfolio/tools/side-effect-budget/) — AIエージェントに許す能力から、被害上限を概算する
 
 ## 実務経験
 
